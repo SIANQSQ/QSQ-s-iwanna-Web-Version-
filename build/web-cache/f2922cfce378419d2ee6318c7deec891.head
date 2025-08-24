@@ -1,0 +1,24 @@
+Connection: close
+Content-Length: 283404
+Server: GitHub.com
+Content-Type: application/javascript; charset=utf-8
+permissions-policy: interest-cohort=()
+Last-Modified: Sun, 06 Oct 2024 23:30:36 GMT
+Access-Control-Allow-Origin: *
+Strict-Transport-Security: max-age=31556952
+ETag: "67031d9c-4530c"
+expires: Wed, 16 Oct 2024 03:10:18 GMT
+Cache-Control: max-age=600
+x-proxy-cache: MISS
+X-GitHub-Request-Id: 5ABB:2E6418:504177:575B19:670F2C42
+Accept-Ranges: bytes
+Age: 0
+Date: Wed, 16 Oct 2024 03:00:18 GMT
+Via: 1.1 varnish
+X-Served-By: cache-qpg120085-QPG
+X-Cache: MISS
+X-Cache-Hits: 0
+X-Timer: S1729047619.753077,VS0,VE242
+Vary: Accept-Encoding
+X-Fastly-Request-ID: 6c1d6273b2df330c9df39f8a23f080af227ef245
+
